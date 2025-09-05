@@ -1,3 +1,3 @@
-# Projeto-fazer-News-IA-
-Criação de uma fase news com IA
+# Projeto-fake-News-IA-
+Criação de uma fake news com IA
 
