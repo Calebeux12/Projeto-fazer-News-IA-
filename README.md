@@ -1,2 +1,3 @@
 # Projeto-fazer-News-IA-
-Criação de uma notícia falsas na contemporaneidade 
+Criação de uma fase news com IA
+
